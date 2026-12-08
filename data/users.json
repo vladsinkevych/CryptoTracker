@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "admin",
+    "email": "admin",
+    "passwordHash": "scrypt$a1b2c3d4e5f60718293a4b5c6d7e8f90$affc7c0c1f343d345765ae0b7d3da58b7920eb0c6c29f459cc2be924466efa4c",
+    "role": "Адміністратор",
+    "blocked": false,
+    "protected": true,
+    "createdAt": "2026-11-20 14:30",
+    "avatar": "/assets/default-avatar.svg"
+  },
+  {
+    "id": 1796687261758,
+    "name": "Влад",
+    "email": "vlad.sinkevych@gmail.com",
+    "passwordHash": "scrypt$08cde2a67f0311d4e558504050e46f54$6c3630a24ab60ca101ce055ba2c85ac481132de15c4b4cb12490c19cacbd3648",
+    "role": "Користувач",
+    "avatar": "/assets/default-avatar.svg",
+    "blocked": false,
+    "protected": false,
+    "createdAt": "2026-12-07 23:47"
+  }
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 40" width="210" height="40" fill="none">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M10 24L15 18L19 22L26 14" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="26" cy="14" r="2.5" fill="#34D399"/>
+  <text x="44" y="26" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.4">Crypto<tspan fill="#38BDF8">Tracker</tspan></text>
+</svg>

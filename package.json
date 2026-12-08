@@ -1,0 +1,16 @@
+{
+  "name": "cryptotracker",
+  "version": "2.2.0",
+  "description": "CryptoTracker — Веб-додаток",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
